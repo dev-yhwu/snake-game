@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake — yhwu dev</title>
+<meta name="description" content="A small snake game in the browser. Keyboard, swipe or on-screen pad. No dependencies, works offline.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161233'/%3E%3Crect x='5' y='13' width='6' height='6' rx='2' fill='%2314D8C4'/%3E%3Crect x='12' y='13' width='6' height='6' rx='2' fill='%2322AEEB'/%3E%3Crect x='19' y='13' width='6' height='6' rx='2' fill='%237B3FF2'/%3E%3Ccircle cx='26' cy='8' r='3' fill='%23FF5C7A'/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Snake</h1>
+    <p class="sub">Eat, grow, don't bite yourself. Arrow keys / WASD, swipe, or the pad.</p>
+  </header>
+
+  <div class="hud" aria-live="polite">
+    <span>Score <strong id="score">0</strong></span>
+    <span>Best <strong id="best">0</strong></span>
+    <span id="state">Press space or tap Start</span>
+  </div>
+
+  <canvas id="board" width="400" height="400" tabindex="0"
+          aria-label="Snake game board. Use arrow keys or WASD to steer."></canvas>
+
+  <div class="row">
+    <button id="start" type="button">Start</button>
+    <button id="pause" type="button" disabled>Pause</button>
+  </div>
+
+  <div class="pad" aria-label="Direction pad">
+    <button type="button" data-dir="up" aria-label="Up">↑</button>
+    <button type="button" data-dir="left" aria-label="Left">←</button>
+    <button type="button" data-dir="down" aria-label="Down">↓</button>
+    <button type="button" data-dir="right" aria-label="Right">→</button>
+  </div>
+
+  <footer>Built by <a href="https://github.com/dev-yhwu">yhwu dev</a> · MIT · logic in <code>snake-core.js</code>, tested with <code>node --test</code></footer>
+</main>
+<script src="snake-core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
